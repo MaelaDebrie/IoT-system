@@ -1,0 +1,41 @@
+<html>
+ <head>
+    <title>Youpi !</title>
+    <script src="{{ url_for('static', filename='mqtt.js') }}"></script>
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+    <script src="{{ url_for('static', filename='gcharts.js')}}"></script>
+    <script src="{{ url_for('static', filename='charts.js') }}"></script>
+    <link rel="stylesheet" href="{{ url_for('static', filename='cute.css') }}">
+</head>
+  <body>
+    <h1>Bienvenue sur la plateforme d'interaction avec vos capteurs !</h1>
+    <fieldset>
+      <legend>Interaction avec les LEDs</legend>
+      <label for="buzzer_led">LED sur le buzzer : </label>
+      <button onclick="led_change_buzzer(this)" type="button" id="buzzer_led">Eteindre</button>
+      <br>
+      <label for="pir_led">LED sur le PIR       : </label>
+      <button onclick="led_change_pir()" type="button" id="pir_led">Eteindre</button>
+    
+    </fieldset>
+
+    <fieldset>
+      <legend>Jouer une musique</legend>
+      <button onclick="buzzer_change_F1()" type="button" id="pir_buzzer_f1">F1</button>
+      <button onclick="buzzer_change_android()" type="button" id="pir_buzzer_android">Android</button>
+      <button onclick="buzzer_change_idle()" type="button" id="pir_buzzer_idle">Stop</button>
+    </fieldset>
+    <fieldset>
+      <legend>Ecrire un message</legend>
+      <input type="text" id="text" placeholder="S'affichera sur le OLED !"></input>
+      <br>
+      <button onclick="send_pir()" type="button" id="oled_pir" class="special">Envoyer à l'OLED PIR</button>
+      <button onclick="send_buzzer()" type="button" id="oled_buzzer" class="special">Envoyer à l'OLED Buzzer</button>
+      <button onclick="send_both()" type="button" id="oled_buzzer" class="special">Envoyer aux 2</button>
+    </fieldset>
+    <fieldset>
+      <legend>Histogramme des photorésistances</legend>
+      <div id="chart_div"></div>
+    </fieldset>
+  </body>
+</html>

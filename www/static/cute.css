@@ -1,0 +1,43 @@
+body { /* For all elements */
+    background-color: #fae2bc;
+    text-align: center;
+    font-family: "Lucida Console", "Courier New", monospace;
+  }
+  
+  fieldset { /* Inside of fieldsets (form parts) */
+    background-color: #fcebd0;
+    text-align: center;
+    width: 50%;
+    text-align: center;
+    margin: 10px auto;
+    
+  }
+
+  legend { /*Name of form part : prettier if background is united*/
+    margin: auto;
+    text-align: center;
+    background-color:  #fcebd0;
+    border-radius: 10px;
+  }
+  
+  button {
+    background-color: #fcd5d0;
+    border-radius: 5px;
+    border: 2px solid #fcd5b0;
+    width: 100px;
+    height: 25px;
+    margin: 3px;
+  }
+  
+  button:hover { /*When mouse is over button*/
+    background-color: #fcd5b0;
+  }
+
+  .special { /*Because there is more text in those buttons so I made them bigger */
+    background-color: #fcd5d0;
+    border-radius: 5px;
+    border: 2px solid #fcd5b0;
+    width: 200px;
+    height: 50px;
+    margin: 3px;
+  }
